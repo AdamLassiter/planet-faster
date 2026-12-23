@@ -1,0 +1,31 @@
+<Project>
+  <!-- Shared by the mod and its tests. -->
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <GameDir Condition="'$(GameDir)'==''">F:\SteamLibrary\steamapps\common\The Planet Crafter</GameDir>
+    <BepInExCore Condition="'$(BepInExCore)'==''">$(GameDir)\BepInEx\core</BepInExCore>
+    <Managed>$(GameDir)\Planet Crafter_Data\Managed</Managed>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.3" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="Assembly-CSharp" HintPath="$(Managed)\Assembly-CSharp.dll" Private="false" Publicize="true" />
+    <Reference Include="Unity.Netcode.Runtime" HintPath="$(Managed)\Unity.Netcode.Runtime.dll" Private="false" Publicize="true" />
+    <Reference Include="Unity.Mathematics" HintPath="$(Managed)\Unity.Mathematics.dll" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(Managed)\UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(Managed)\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="UnityEngine.PhysicsModule" HintPath="$(Managed)\UnityEngine.PhysicsModule.dll" Private="false" />
+    <Reference Include="UnityEngine.UI" HintPath="$(Managed)\UnityEngine.UI.dll" Private="false" />
+    <Reference Include="UnityEngine.UIModule" HintPath="$(Managed)\UnityEngine.UIModule.dll" Private="false" />
+    <Reference Include="EVP5" HintPath="$(Managed)\EVP5.dll" Private="false" />
+    <Reference Include="System" HintPath="$(Managed)\System.dll" Private="false" />
+    <Reference Include="System.Core" HintPath="$(Managed)\System.Core.dll" Private="false" />
+    <Reference Include="netstandard" HintPath="$(Managed)\netstandard.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(BepInExCore)\0Harmony.dll" Private="false" />
+    <Reference Include="BepInEx" HintPath="$(BepInExCore)\BepInEx.dll" Private="false" />
+  </ItemGroup>
+</Project>
