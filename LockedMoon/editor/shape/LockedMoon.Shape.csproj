@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The part of the mod that is only maths, for the map editor. It doesn't need the game. -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <DebugType>none</DebugType>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\src\Areas.cs;..\..\src\Before.cs;..\..\src\Bridges.cs;..\..\src\Chasms.cs;..\..\src\Chunks.cs;..\..\src\Climate.cs;..\..\src\Deposits.cs;..\..\src\Edits.cs;..\..\src\Ending.cs;..\..\src\Eye.cs;..\..\src\Flesh.cs;..\..\src\Formations.cs;..\..\src\Gifts.cs;..\..\src\Ground.cs;..\..\src\HeldSea.cs;..\..\src\Hidden.cs;..\..\src\Hollows.cs;..\..\src\Later.cs;..\..\src\Lowgate.cs;..\..\src\Regions.cs;..\..\src\Mesher.cs;..\..\src\Nature.cs;..\..\src\Cover.cs;..\..\src\Wilds.cs;..\..\src\Mine.cs;..\..\src\Beams.cs;..\..\src\Outfit.cs;..\..\src\Plants.cs;..\..\src\Pools.cs;..\..\src\Ruins.cs;..\..\src\Shapes.cs;..\..\src\Stages.cs;..\..\src\Stock.cs;..\..\src\Story.cs;..\..\src\Pads.cs;..\..\src\Ships.cs;..\..\src\Suits.cs;..\..\src\Supplies.cs;..\..\src\Tendrils.cs;..\..\src\Tunes.cs;..\..\src\Valleys.cs;..\..\src\Waters.cs;..\..\src\Waymarks.cs;..\..\src\Wonders.cs;..\..\src\Wrecks.cs" />
+    <AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleTo"><_Parameter1>LockedMoon.Editor</_Parameter1></AssemblyAttribute>
+  </ItemGroup>
+</Project>

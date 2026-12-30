@@ -1,0 +1,2 @@
+# Made by the map editor. Heights are metres above the ground.
+next	1

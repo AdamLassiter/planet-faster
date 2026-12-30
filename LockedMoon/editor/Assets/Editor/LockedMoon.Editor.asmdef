@@ -1,0 +1,1 @@
+{ "name": "LockedMoon.Editor", "references": ["LockedMoon.Things"], "includePlatforms": ["Editor"], "overrideReferences": false, "autoReferenced": true }

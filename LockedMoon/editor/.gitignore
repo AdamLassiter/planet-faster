@@ -1,0 +1,18 @@
+# Unity makes these again.
+/Library/
+/Logs/
+/Temp/
+/UserSettings/
+/obj/
+/shape/bin/
+/shape/obj/
+*.csproj.user
+/*.csproj
+/*.sln
+/*.slnx
+/.vs/
+/.idea/
+# Copied from the installed game. Never publish them.
+/Assets/Game~/
+/Assets/Plugins/
+/.venv/

@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <Compile Include="Tests.cs" />
+    <Compile Include="LaterTests.cs" />
+    <None Include="built.txt" CopyToOutputDirectory="PreserveNewest" />
+    <Reference Include="LockedMoon" HintPath="..\bin\Release\net472\LockedMoon.dll" Private="false" />
+  </ItemGroup>
+</Project>

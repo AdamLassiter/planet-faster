@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Version>0.25.0</Version> <!-- also in src\Plugin.cs -->
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src\**\*.cs" />
+    <!-- What was changed in the map editor. -->
+    <EmbeddedResource Include="map\ground.bin" LogicalName="ground.bin" Condition="Exists('map\ground.bin')" />
+    <EmbeddedResource Include="map\things.txt" LogicalName="things.txt" Condition="Exists('map\things.txt')" />
+  </ItemGroup>
+</Project>
